@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "BS-AP&O GMPPT: simulation code for the hybrid binary search-based adaptive P&O tracker"
+authors:
+  - family-names: Tanala
+    given-names: Subrahmanyam
+    affiliation: "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India"
+    orcid: "https://orcid.org/0009-0003-7760-0522"
+version: "2.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/subrahmanyamtanala-rgb/certified-gmppt"
+preferred-citation:
+  type: article
+  title: "Certified global maximum power point tracking under partial shading: a monotonicity-bounded binary search with adaptive perturb and observe"
+  authors:
+    - family-names: Tanala
+      given-names: Subrahmanyam
+  status: submitted

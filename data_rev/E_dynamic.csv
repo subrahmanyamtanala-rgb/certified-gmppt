@@ -1,0 +1,71 @@
+scenario,noise,detector,method,eta,searches,search_samples,reasons
+E1 slow ramp,0.005,fixed,BS-AP&O,0.8879605320781957,1,18,
+E1 slow ramp,0.005,fixed,Full scan,0.8540985746518972,1,91,
+E1 slow ramp,0.005,fixed,PSO,0.88629945357463,1,80,
+E1 slow ramp,0.005,fixed,0.8Voc scan,0.8894393616792479,1,4,
+E1 slow ramp,0.005,fixed+drift,BS-AP&O,0.9862331545644227,6,106,drift;drift;drift;drift;drift
+E1 slow ramp,0.005,fixed+drift+periodic,BS-AP&O,0.9847160443750682,7,118,drift;drift;drift;drift;drift;period
+E1 slow ramp,0.005,fixed+drift+periodic,Full scan,0.8653384594999249,5,455,drift;drift;drift;drift;period
+E1 slow ramp,0.005,fixed+drift+periodic,PSO,0.9680174425647285,5,480,drift;drift;drift;drift;period
+E1 slow ramp,0.005,fixed+drift+periodic,0.8Voc scan,0.9907103556833429,7,28,drift;drift;drift;drift;drift;period
+E1 slow ramp,0.005,adaptive+drift+periodic,BS-AP&O,0.9847160443750682,7,118,drift;drift;drift;drift;drift;period
+E2 moving cloud,0.005,fixed,BS-AP&O,0.9373647403598739,13,196,step;step;step;step;step;step;step;step;step;step;step;step
+E2 moving cloud,0.005,fixed,Full scan,0.7845443879362126,7,637,step;step;step;step;step;step
+E2 moving cloud,0.005,fixed,PSO,0.8856379863375615,7,625,step;step;step;step;step;step
+E2 moving cloud,0.005,fixed,0.8Voc scan,0.9512502439154567,8,64,step;step;step;step;step;step;step
+E2 moving cloud,0.005,fixed+drift,BS-AP&O,0.9335390363468861,17,286,drift;drift;drift;drift;drift;step;drift;step;drift;step;drift;drift;step;drift;drift;drift
+E2 moving cloud,0.005,fixed+drift+periodic,BS-AP&O,0.9335390363468861,17,286,drift;drift;drift;drift;drift;step;drift;step;drift;step;drift;drift;step;drift;drift;drift
+E2 moving cloud,0.005,fixed+drift+periodic,Full scan,0.7036912969090814,9,819,drift;step;step;drift;drift;drift;step;drift;drift
+E2 moving cloud,0.005,fixed+drift+periodic,PSO,0.8570066141384141,10,910,step;step;step;drift;drift;step;drift;drift;drift
+E2 moving cloud,0.005,fixed+drift+periodic,0.8Voc scan,0.944728834158852,17,136,drift;drift;drift;drift;drift;drift;drift;step;drift;step;drift;step;step;drift;drift;drift
+E2 moving cloud,0.005,adaptive+drift+periodic,BS-AP&O,0.9404787816185642,17,281,drift;drift;drift;drift;drift;step;drift;step;drift;drift;drift;drift;drift;step;step;drift
+E3 repeated transitions,0.005,fixed,BS-AP&O,0.8850842388239153,10,182,step;step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed,Full scan,0.7662699435235782,6,546,step;step;step;step;step
+E3 repeated transitions,0.005,fixed,PSO,0.8641903981843391,9,745,step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed,0.8Voc scan,0.8994416627562548,10,40,step;step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed+drift,BS-AP&O,0.8850842388239153,10,182,step;step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed+drift+periodic,BS-AP&O,0.8850842388239153,10,182,step;step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed+drift+periodic,Full scan,0.7662699435235782,6,546,step;step;step;step;step
+E3 repeated transitions,0.005,fixed+drift+periodic,PSO,0.8641903981843391,9,745,step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed+drift+periodic,0.8Voc scan,0.8994416627562548,10,40,step;step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,adaptive+drift+periodic,BS-AP&O,0.967352535292772,12,211,step;step;step;step;step;step;step;step;step;step;step
+E4 hidden GMPP shift,0.005,fixed,BS-AP&O,0.7771808067312558,1,13,
+E4 hidden GMPP shift,0.005,fixed,Full scan,0.7607318952165735,1,91,
+E4 hidden GMPP shift,0.005,fixed,PSO,0.7749042582909622,1,65,
+E4 hidden GMPP shift,0.005,fixed,0.8Voc scan,0.7776112116461572,1,4,
+E4 hidden GMPP shift,0.005,fixed+drift,BS-AP&O,0.7771808067312558,1,13,
+E4 hidden GMPP shift,0.005,fixed+drift+periodic,BS-AP&O,0.984203338056397,5,80,period;drift;drift;period
+E4 hidden GMPP shift,0.005,fixed+drift+periodic,Full scan,0.9091448722574924,3,273,period;drift;period
+E4 hidden GMPP shift,0.005,fixed+drift+periodic,PSO,0.9731644275907684,4,300,period;drift;period
+E4 hidden GMPP shift,0.005,fixed+drift+periodic,0.8Voc scan,0.9893620474874971,5,20,period;drift;drift;drift
+E4 hidden GMPP shift,0.005,adaptive+drift+periodic,BS-AP&O,0.984203338056397,5,80,period;drift;drift;period
+E5 constant (false restarts),0.005,fixed,BS-AP&O,0.9972110514654612,1,17,
+E5 constant (false restarts),0.005,fixed,Full scan,0.9915963333995451,1,91,
+E5 constant (false restarts),0.005,fixed,PSO,0.9967530031339267,1,60,
+E5 constant (false restarts),0.005,fixed,0.8Voc scan,0.9971356389054364,1,4,
+E5 constant (false restarts),0.005,fixed+drift,BS-AP&O,0.9972110514654612,1,17,
+E5 constant (false restarts),0.005,fixed+drift+periodic,BS-AP&O,0.9927265561317168,12,181,period;period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.005,fixed+drift+periodic,Full scan,0.9327696008024728,10,910,period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.005,fixed+drift+periodic,PSO,0.9886930539271445,11,705,period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.005,fixed+drift+periodic,0.8Voc scan,0.9949285848203898,12,48,period;period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.005,adaptive+drift+periodic,BS-AP&O,0.9927265561317168,12,181,period;period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.01,fixed,BS-AP&O,0.9943084114941405,1,18,
+E5 constant (false restarts),0.01,fixed,Full scan,0.9888175991267705,1,91,
+E5 constant (false restarts),0.01,fixed,PSO,0.9944461394943713,1,55,
+E5 constant (false restarts),0.01,fixed,0.8Voc scan,0.9946726468557925,1,4,
+E5 constant (false restarts),0.01,fixed+drift,BS-AP&O,0.9943084114941405,1,18,
+E5 constant (false restarts),0.01,fixed+drift+periodic,BS-AP&O,0.9897916881161228,12,184,period;period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.01,fixed+drift+periodic,Full scan,0.931340262471589,10,910,period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.01,fixed+drift+periodic,PSO,0.9864390665810014,11,755,period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.01,fixed+drift+periodic,0.8Voc scan,0.9923196217028301,12,48,period;period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.01,adaptive+drift+periodic,BS-AP&O,0.9897916881161228,12,184,period;period;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.02,fixed,BS-AP&O,0.9860088648954525,3,52,step;step
+E5 constant (false restarts),0.02,fixed,Full scan,0.9743323898024199,3,273,step;step
+E5 constant (false restarts),0.02,fixed,PSO,0.9901329573233685,3,220,step;step
+E5 constant (false restarts),0.02,fixed,0.8Voc scan,0.991729417087868,2,8,step
+E5 constant (false restarts),0.02,fixed+drift,BS-AP&O,0.9860088648954525,3,52,step;step
+E5 constant (false restarts),0.02,fixed+drift+periodic,BS-AP&O,0.9845978027831546,16,287,period;drift;period;step;period;step;step;period;period;period;period;step;period;period;step
+E5 constant (false restarts),0.02,fixed+drift+periodic,Full scan,0.9299947998769265,11,1001,period;period;drift;period;period;period;period;period;period;period
+E5 constant (false restarts),0.02,fixed+drift+periodic,PSO,0.9832758625764333,12,900,period;period;period;period;period;step;period;step;period;period;step
+E5 constant (false restarts),0.02,fixed+drift+periodic,0.8Voc scan,0.9896608900234323,14,56,period;drift;period;step;period;period;period;period;period;period;period;period;period
+E5 constant (false restarts),0.02,adaptive+drift+periodic,BS-AP&O,0.9856823901559807,15,265,period;drift;period;step;period;period;period;period;period;period;step;period;period;step

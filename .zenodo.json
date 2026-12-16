@@ -1,0 +1,8 @@
+{
+  "title": "BS-AP&O GMPPT: simulation code and result tables",
+  "upload_type": "software",
+  "description": "Python and C simulation code, raw Monte Carlo results and figure/table scripts for the paper 'Hybrid binary search-based adaptive perturb and observe algorithm for global maximum power point tracking under partial shading conditions'.",
+  "creators": [{"name": "Tanala, Subrahmanyam", "affiliation": "ANITS, Visakhapatnam, India", "orcid": "0009-0003-7760-0522"}],
+  "license": "MIT",
+  "keywords": ["photovoltaic", "partial shading", "GMPPT", "binary search", "branch and bound", "perturb and observe"]
+}

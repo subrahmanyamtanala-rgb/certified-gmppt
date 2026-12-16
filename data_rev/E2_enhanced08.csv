@@ -1,0 +1,11 @@
+scenario,noise,detector,method,eta,searches,search_samples,reasons
+E1 slow ramp,0.005,fixed,E-0.8Voc scan,0.88894010444035,1,8,
+E1 slow ramp,0.005,fixed+drift+periodic,E-0.8Voc scan,0.9870419076909348,8,64,drift;drift;drift;drift;drift;drift;period
+E2 moving cloud,0.005,fixed,E-0.8Voc scan,0.9460591872973744,10,120,step;step;step;step;step;step;step;step;step
+E2 moving cloud,0.005,fixed+drift+periodic,E-0.8Voc scan,0.9396681305140294,17,204,drift;drift;drift;drift;drift;step;drift;step;drift;drift;drift;drift;step;drift;drift;drift
+E3 repeated transitions,0.005,fixed,E-0.8Voc scan,0.8972086767644033,10,80,step;step;step;step;step;step;step;step;step
+E3 repeated transitions,0.005,fixed+drift+periodic,E-0.8Voc scan,0.8972086767644033,10,80,step;step;step;step;step;step;step;step;step
+E4 hidden GMPP shift,0.005,fixed,E-0.8Voc scan,0.7775897988905537,1,8,
+E4 hidden GMPP shift,0.005,fixed+drift+periodic,E-0.8Voc scan,0.9853673645425163,6,48,period;drift;drift;drift;period
+E5 constant (false restarts),0.005,fixed,E-0.8Voc scan,0.9971171951383487,1,8,
+E5 constant (false restarts),0.005,fixed+drift+periodic,E-0.8Voc scan,0.9935458680848847,12,96,period;period;period;period;period;period;period;period;period;period;period
