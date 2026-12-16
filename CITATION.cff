@@ -10,6 +10,7 @@ version: "2.0.0"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/subrahmanyamtanala-rgb/certified-gmppt"
+doi: 10.5281/zenodo.25300012
 preferred-citation:
   type: article
   title: "Certified global maximum power point tracking under partial shading: a monotonicity-bounded binary search with adaptive perturb and observe"

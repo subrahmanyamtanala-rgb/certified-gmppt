@@ -2,7 +2,7 @@
 
 Code behind the paper *Certified global maximum power point tracking under partial shading: a monotonicity-bounded binary search with adaptive perturb and observe* (S. Tanala, ANITS). Every number in the paper comes from the CSV files in `data_rev/`, which the scripts below regenerate with fixed random seeds.
 
-Repository: https://github.com/subrahmanyamtanala-rgb/certified-gmppt · Licence: MIT (see `LICENSE`, `CITATION.cff`).
+Repository: https://github.com/subrahmanyamtanala-rgb/certified-gmppt · Archive: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25300012.svg)](https://doi.org/10.5281/zenodo.25300012) · Licence: MIT (see `LICENSE`, `CITATION.cff`).
 
 ## Contents
 | File | What it does |
